@@ -38,10 +38,10 @@
     "@ionic/angular-toolkit": "^13.0.0",
     "angular-cli-ghpages": "^3.1.0",
     "angular-eslint": "22.0.0",
-    "eslint": "^10.10.0",
+    "eslint": "^10.16.0",
     "jsdom": "^26.0.0",
     "typescript": "~6.0.0",
-    "typescript-eslint": "^8.61.0",
+    "typescript-eslint": "^8.75.0",
     "vitest": "~4.0.18"
   },
   "description": "Planeador semanal de comidas, lista de mercado, nevera e hidratación"
